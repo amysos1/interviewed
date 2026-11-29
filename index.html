@@ -562,6 +562,10 @@ li.row.sponsored, .job-sponsored { background: linear-gradient(135deg, #fff7fc, 
 .netpop{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px;background:rgba(40,20,80,.45)}
 .netpop-card{max-width:440px;width:100%;background:#fff;border-radius:20px;padding:24px;box-shadow:0 20px 60px rgba(80,40,160,.35);border:2px solid #c9b6ff;text-align:center}
 .netpop-card h2{margin:6px 0 10px;font-size:1.25rem}.netpop-card .acts{justify-content:center;margin-top:14px}.netpop-spark{font-size:2rem}
+
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.feat{background:#fff;border:1px solid #e6dcf5;border-radius:16px;padding:16px}
+.feat .ico{font-size:1.5rem}.feat h3{margin:6px 0 4px;font-size:1.02rem}.feat p{margin:0;color:var(--muted,#5b5470);font-size:.93rem}
 </style>
 
 <div class="shell">
@@ -579,7 +583,7 @@ li.row.sponsored, .job-sponsored { background: linear-gradient(135deg, #fff7fc, 
           <a class="btn ghost" href="#login">Log in</a>
         </div>
       </div>
-      <div class="art" role="img" aria-label="Illustration: a cute red dragon with spiky hair and a headset, recording a video answer, with a question card, a round tracker and a heart floating around the video frame">
+      <div class="art" role="img" aria-label="Illustration: a cute red dragon with spiky hair, bangs and white headphones, recording a video answer, with a question card, a round tracker and a heart floating around the video frame">
         <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span><span class="blob b3" aria-hidden="true"></span>
         <div class="art-frame">
           <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -603,10 +607,11 @@ li.row.sponsored, .job-sponsored { background: linear-gradient(135deg, #fff7fc, 
             <path d="M134 106L130 64l26 22 4-42 24 32 14-42 16 42 24-34 6 42 26-24-4 46q-66-30-136 0z" fill="#ffd23f"/><path d="M160 86l4-26 14 22M214 74l12-30 8 30M250 82l8-22 4 26" fill="none" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M146 100l-18-42 36 24zM254 100l18-42-36 24z" fill="#fff" stroke="#e6dcf5" stroke-width="2" stroke-linejoin="round"/>
             <ellipse cx="200" cy="146" rx="70" ry="64" fill="#ff5a5f"/>
+            <path d="M133 108Q132 68 200 64Q268 68 267 108Q258 90 250 113Q240 91 228 115Q216 93 204 117Q192 93 180 115Q166 91 156 113Q144 90 133 108z" fill="#ffd23f"/><path d="M158 100l-6 12M182 98l-4 14M206 98l-1 15M230 98l5 14M252 100l8 12" fill="none" stroke="#ff9f1c" stroke-width="3" stroke-linecap="round"/>
             <ellipse cx="200" cy="174" rx="42" ry="29" fill="#ff9c9c"/>
-            <path d="M128 134c0-50 32-78 72-78s72 28 72 78" fill="none" stroke="#6a2fd8" stroke-width="9" stroke-linecap="round"/>
-            <rect x="114" y="126" width="20" height="40" rx="10" fill="#6a2fd8"/><rect x="266" y="126" width="20" height="40" rx="10" fill="#6a2fd8"/>
-            <path d="M276 162c0 24-18 34-46 36" fill="none" stroke="#6a2fd8" stroke-width="6" stroke-linecap="round"/><circle cx="226" cy="198" r="8" fill="#ff9ec9"/>
+            <path d="M128 134c0-50 32-78 72-78s72 28 72 78" fill="none" stroke="#e3dcf2" stroke-width="12" stroke-linecap="round"/><path d="M128 134c0-50 32-78 72-78s72 28 72 78" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+            <rect x="113" y="125" width="22" height="42" rx="11" fill="#fff" stroke="#e3dcf2" stroke-width="2.5"/><rect x="265" y="125" width="22" height="42" rx="11" fill="#fff" stroke="#e3dcf2" stroke-width="2.5"/><rect x="119" y="136" width="10" height="20" rx="5" fill="#efe9fb"/><rect x="271" y="136" width="10" height="20" rx="5" fill="#efe9fb"/>
+            <path d="M276 162c0 24-18 34-46 36" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="226" cy="198" r="8" fill="#ff9ec9"/>
             <ellipse cx="170" cy="138" rx="11" ry="14" fill="#2b1650"/><ellipse cx="230" cy="138" rx="11" ry="14" fill="#2b1650"/>
             <circle cx="174" cy="132" r="4.5" fill="#fff"/><circle cx="234" cy="132" r="4.5" fill="#fff"/>
             <ellipse cx="148" cy="164" rx="15" ry="10" fill="url(#artcheek)"/><ellipse cx="252" cy="164" rx="15" ry="10" fill="url(#artcheek)"/>
@@ -628,6 +633,21 @@ li.row.sponsored, .job-sponsored { background: linear-gradient(135deg, #fff7fc, 
         <li class="step"><span class="n">STEP 2</span><h3>Interviewees show interest</h3><p>Interviewees browse jobs and say they are interested. Employers see the list and send invitations.</p></li>
         <li class="step"><span class="n">STEP 3</span><h3>Round after round</h3><p>Each round is either a pre-recorded interview or a live one, and a live one can be recorded.</p></li>
       </ol>
+    </section>
+
+    <section>
+      <div class="steps-head"><span class="eyebrow">What you get</span><h2>Made for real people, not robots</h2></div>
+      <div class="feats">
+        <div class="feat"><span class="ico" aria-hidden="true">🎥</span><h3>Answer on camera, any time</h3><p>Record your answers when it suits you. No scheduling, no phone tag.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">🎯</span><h3>Matched, not buried</h3><p>Employers see the best matches first, using the profile, resume and screening answers.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">✅</span><h3>Screening that scores itself</h3><p>Quick questions with right answers are scored for you, so great people rise to the top.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">🔎</span><h3>Employer word search</h3><p>Search by words like “emails” or “SQL”, then invite everyone, or just the top 50.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">📹</span><h3>Live interviews, built in</h3><p>Meet on video from the site and rate how it went.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">🔒</span><h3>You choose who watches</h3><p>Public, only employers, or unlisted for people with the link.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">🤝</span><h3>Networks and references</h3><p>Build a network, give and ask for references, and write recommendations.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">☕</span><h3>Coffee chat</h3><p>Meet someone new over video and grow your circle.</p></div>
+        <div class="feat"><span class="ico" aria-hidden="true">🌐</span><h3>Jobs from across the web</h3><p>Browse jobs from other sites too, all in one place.</p></div>
+      </div>
     </section>
 
     <section class="two">
@@ -735,7 +755,7 @@ li.row.sponsored, .job-sponsored { background: linear-gradient(135deg, #fff7fc, 
   <div id="ads" class="ads" aria-label="Advertisements"></div>
   <footer>
     <span>Interviewed. Video interviews for interviewees and employers.</span>
-    <span>&copy; 2026 Mia. All rights reserved. · <span id="site-version">Version 1.33.0</span> · <a href="#ranking">Ranking</a> · <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> · <a href="#sync">Sync check</a> · <a href="#admin-setup">Administrator</a></span>
+    <span>&copy; 2026 Mia. All rights reserved. · <span id="site-version">Version 1.34.2</span> · <a href="#ranking">Ranking</a> · <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> · <a href="#sync">Sync check</a> · <a href="#admin-setup">Administrator</a></span>
   </footer>
 </div>
 
@@ -1051,6 +1071,23 @@ function go(h) {
   route();
 }
 function refresh() { route(true); }
+/* Background updates (sync timers) must never wipe a form someone is typing in. Only the person's own clicks and typing may re-draw a page that has unsaved text. */
+var userEvt = false;
+['click', 'submit', 'change', 'input', 'keydown', 'pointerdown', 'touchend'].forEach(function (n) { document.addEventListener(n, function () { userEvt = true; setTimeout(function () { userEvt = false; }, 0); }, true); });
+function formDirty() {
+  var a = document.getElementById('app'); if (!a) return false;
+  var f = a.querySelectorAll('input, textarea, select, [contenteditable="true"]');
+  for (var i = 0; i < f.length; i++) {
+    var e = f[i], t = (e.type || '').toLowerCase();
+    if (e.isContentEditable && e.getAttribute('contenteditable') === 'true') { if ((e.textContent || '').trim()) return true; continue; }
+    if (t === 'file' || t === 'hidden' || t === 'button' || t === 'submit') continue;
+    if (t === 'checkbox' || t === 'radio') { if (e.checked !== e.defaultChecked) return true; continue; }
+    if (e.tagName === 'SELECT') { if (Array.prototype.some.call(e.options, function (o) { return o.selected !== o.defaultSelected; })) return true; continue; }
+    if (e.value !== e.defaultValue) return true;
+  }
+  return false;
+}
+refresh = (function (prev) { return function () { if (!userEvt && formDirty()) return; return prev.apply(this, arguments); }; })(refresh);
 function show(html, after) {
   var a = $('app'); a.innerHTML = html;
   if (after) after(a);
@@ -1456,7 +1493,7 @@ function viewJobs() {
         var n = db.interests.filter(function (i) { return i.jobId === j.id; }).length, m = db.invites.filter(function (i) { return i.jobId === j.id; }).length;
         return '<li class="row"><div class="grow"><a class="name" href="#job-' + j.id + '">' + esc(j.title) + '</a><span class="meta">' + esc(jobMeta(j)) + '</span>' +
           '<div class="chips">' + chip(j.status === 'open' ? 'Open' : 'Closed', j.status === 'open' ? 'solid' : 'muted') + chip(n + ' interested') + chip(m + ' invitations', 'muted') + chip(j.questions.length + ' questions', 'muted') + '</div></div>' +
-          '<a class="btn ghost small" href="#job-' + j.id + '">Manage</a></li>';
+          '<div class="acts job-btns"><button class="btn ghost small" type="button" data-mgr="1" data-act="job-go" data-v="sponsor" data-id="' + j.id + '">Sponsor</button><button class="btn ghost small" type="button" data-act="job-go" data-v="people" data-id="' + j.id + '">Interviewees</button><button class="btn ghost small" type="button" data-act="job-go" data-v="edit" data-id="' + j.id + '">Edit job</button></div></li>';
       }).join('') + '</ul>' :
         '<div class="empty"><h3>No jobs yet</h3><p>Post your first job, add your own questions, and interviewees can tell you they are interested.</p><a class="btn" href="#job-new">Post a job</a></div>') + '</div>');
     return;
@@ -2984,6 +3021,7 @@ function viewCoffee() {
     show(h); return;
   }
   if (u.pro && u.pro.active && !(u.coffee && u.coffee.active)) h += '<p class="sub">Pro access was given to you by the administrator.</p>';
+  else if (u.role !== 'admin' && u.coffee && u.coffee.paid) h += '<p class="sub">Your coffee chat subscription is active' + (u.coffee.renewsAt ? ' until ' + esc(fmtDate(u.coffee.renewsAt)) : '') + '. <button class="btn ghost small" type="button" data-act="manage-sub">Manage or cancel subscription</button></p>';
   else if (u.role !== 'admin') h += '<p class="sub">Your coffee chat subscription is active ($' + COFFEE_PRICE + '/month, demo). <button class="btn ghost small" type="button" data-act="coffee-cancel">Cancel subscription</button></p>';
   h += '<div class="seg" role="group" aria-label="Coffee chat"><button type="button" data-act="ct-tab" data-v="chats" aria-pressed="' + (tab === 'chats') + '">Chats</button><button type="button" data-act="ct-tab" data-v="messages" aria-pressed="' + (tab === 'messages') + '">Messages</button></div>';
   h += tab === 'chats' ? chatsHtml(u) : messagesHtml(u);
@@ -3685,6 +3723,7 @@ function profLoad() {
       pub.fbn = {}; if (d.fbn && typeof d.fbn === 'object') Object.keys(d.fbn).slice(0, 100).forEach(function (k) { pub.fbn[s(k, 40)] = s(d.fbn[k], 400); });
       pub.fb = {}; if (d.fb && typeof d.fb === 'object') Object.keys(d.fb).slice(0, 300).forEach(function (k) { pub.fb[s(k, 40)] = d.fb[k] === 'i' ? 'i' : 'g'; });
       pub.rc = Math.max(0, Math.min(100000, parseInt(d.rc, 10) || 0));
+      pub.xr = xrClean(d.xr); pub.cq = cqClean(d.cq); pub.cm = cmClean(d.cm);
       pub.net = Array.isArray(d.net) ? d.net.slice(0, 200).map(function (x) { return s(x, 40); }).filter(Boolean) : [];
       if (u) { if (u.id === sessionId || u.passHash || !u.remote) return; Object.keys(pub).forEach(function (k) { u[k] = pub[k]; }); }
       else { pub.id = row.id; pub.email = ''; pub.remote = true; pub.linkedin = false; pub.createdAt = Number(d.createdAt) || 0; db.users.push(pub); }
@@ -5624,7 +5663,7 @@ function viewBoost() {
   }).join('');
   show('<div class="page" style="max-width:1100px"><div class="page-head"><div><span class="eyebrow">' + (emp ? 'For employers' : 'Get seen first') + '</span><h1>' + (emp ? 'Network Control' : 'Boost your profile') + '</h1></div></div>' +
     (emp ? '<p class="sub">Anyone on Interviewed can add you to their network without asking. Network Control lets you remove people from your network and decline referral requests. It is month to month.</p>' : '') + (emp ? '' : '<p class="sub">When an employer searches for people or looks for someone to invite, boosted profiles appear above everyone else who matches, with a ✨ Sponsored badge. Free profiles still appear below, so you only pay to be seen sooner. Plans are month to month, so you can stop the day you are hired.</p>') +
-    (t ? '<div class="box strong"><b>Your boost is on (' + (t === 'plus' ? 'Boost Plus' : 'Boost') + ') until ' + esc(fmtDate(u.boostUntil)) + '.</b></div>' : '') +
+    (u.role !== 'admin' ? '<p class="sub"><button class="btn ghost small" type="button" data-act="manage-sub">Manage or cancel a subscription</button></p>' : '') + (t ? '<div class="box strong"><b>Your boost is on (' + (t === 'plus' ? 'Boost Plus' : 'Boost') + ') until ' + esc(fmtDate(u.boostUntil)) + '.</b></div>' : '') +
     '<div class="plan-grid">' + cards + '</div><p class="notice">Payments are not open yet, so nothing is charged. Choose a plan and the site owner will be told you want it; plans are switched on by hand until card payments are added.</p>' +
     (emp ? '' : '<div class="box tint"><b>Tip:</b> a boost works best when your profile lists the real skills and software employers search for.</div>') + '</div>');
 }
@@ -6000,13 +6039,198 @@ refsTab = (function (prev) { return function (u) {
   var box;
   if (coffeePlus(u)) { var pool = plusMembers(u.id).length, got = db.references.filter(function (r) { return r.forId === u.id && r.status === 'accepted'; }).length;
     box = '<div class="box strong"><h3>Coffee Plus ✨</h3><p class="sub">Ask the Plus pool (' + pool + ' other member' + (pool === 1 ? '' : 's') + ', employers included) for a reference and a recommendation letter. Requests go to three members at a time. If none agrees within a week, the site sends it to three more, until someone does. You have ' + got + ' reference' + (got === 1 ? '' : 's') + ' so far.</p><div class="acts"><button class="btn small" type="button" data-act="plus-ask">Ask the Plus pool</button></div></div>'; }
-  else box = '<div class="box strong"><h3>Coffee Plus — $' + CPLUS + ' a month</h3><ul class="bul"><li>Request a reference and a recommendation letter from the Plus pool, even from people you have not met.</li><li>Your request keeps going to more Plus members until someone agrees.</li><li>Employers can join too, and give references and letters.</li></ul><p class="notice">Nobody can be forced to write a letter, so “guaranteed” means we keep routing your request until a member accepts. Prototype checkout: no card is charged yet.</p><div class="acts"><button class="btn small" type="button" data-act="coffee-plus">Choose Coffee Plus ($' + CPLUS + '/month)</button></div></div>';
+  else box = '<div class="box strong"><h3>Coffee Plus — $' + CPLUS + ' a month</h3><ul class="bul"><li>Request a reference and a recommendation letter from the Plus pool, even from people you have not met.</li><li>Your request keeps going to more Plus members until someone agrees.</li><li>Employers can join too, and give references and letters.</li><li>Get matched by a short questionnaire with the Plus member who fits you best. Meet once on video, and if you both click, share your reference details with one tap.</li></ul><p class="notice">Nobody can be forced to write a letter, so “guaranteed” means we keep routing your request until a member accepts. Prototype checkout: no card is charged yet.</p><div class="acts"><button class="btn small" type="button" data-act="coffee-plus">Choose Coffee Plus ($' + CPLUS + '/month)</button></div></div>';
   return box + prev(u);
 }; })(refsTab);
 viewCoffee = (function (prev) { return function () {
   prev(); var u = me(), pg = document.querySelector('#app .page'); if (!pg || !u) return;
-  var sub = pg.querySelector('[data-act="coffee-sub"]'); if (sub && !coffeeOk(u)) { var bx = sub.closest('section'); if (bx) bx.insertAdjacentHTML('afterend', '<section class="box strong"><h2>Coffee Plus · $' + CPLUS + ' a month</h2><ul class="bul"><li>Everything in the $' + COFFEE_PRICE + ' plan</li><li>Guaranteed references and recommendation letters: your request keeps going to Plus members until one agrees</li><li>Employers can join and give references too</li></ul><div class="acts"><button class="btn" type="button" data-act="coffee-plus">Subscribe for $' + CPLUS + '/month</button></div><p class="notice">Prototype checkout: no card is charged yet.</p></section>'); }
+  var sub = pg.querySelector('[data-act="coffee-sub"]'); if (sub && !coffeeOk(u)) { var bx = sub.closest('section'); if (bx) bx.insertAdjacentHTML('afterend', '<section class="box strong"><h2>Coffee Plus · $' + CPLUS + ' a month</h2><ul class="bul"><li>Everything in the $' + COFFEE_PRICE + ' plan</li><li>Guaranteed references and recommendation letters: your request keeps going to Plus members until one agrees</li><li>Employers can join and give references too</li><li>Get matched by a short questionnaire with the Plus member who fits you best. Meet once on video, and if you both click, share your reference details with one tap.</li></ul><div class="acts"><button class="btn" type="button" data-act="coffee-plus">Subscribe for $' + CPLUS + '/month</button></div><p class="notice">Prototype checkout: no card is charged yet.</p></section>'); }
 }; })(viewCoffee);
+/* ---- Coffee Plus matches: questionnaire, best-match meetings, then share reference details with one tap ---- */
+function cqClean(v) {
+  if (!v || typeof v !== 'object') return undefined; var s = function (x, n) { return typeof x === 'string' ? x.slice(0, n) : ''; };
+  var o = { h: s(v.h, 300), v: s(v.v, 300), r: s(v.r, 120), s: [] };
+  (Array.isArray(v.s) ? v.s : []).slice(0, 12).forEach(function (p) { var f = Number(p && p[0]), t = Number(p && p[1]); if (f > 0 && t > f && t - f < 86400000) o.s.push([f, t]); });
+  return o;
+}
+function cmClean(v) {
+  if (!Array.isArray(v)) return undefined; var s = function (x, n) { return typeof x === 'string' ? x.slice(0, n) : ''; }, out = [];
+  v.slice(0, 60).forEach(function (m) { if (!m || typeof m !== 'object') return; var t = Number(m.t) || 0; if (!/^[a-z0-9]{4,40}$/i.test(String(m.i)) || !/^[a-z0-9]{4,40}$/i.test(String(m.o)) || !t) return;
+    out.push({ i: s(m.i, 40), o: s(m.o, 40), t: t, e: Number(m.e) || t + 1800000, f: m.f ? 1 : 0, a: ['p', 'y', 'n'].indexOf(m.a) >= 0 ? m.a : 'p', p: ['', 'm', 's', 'a'].indexOf(m.p) >= 0 ? m.p : '' }); });
+  return out;
+}
+function xrClean(v) {
+  if (!v || typeof v !== 'object') return undefined; var s = function (x, n) { return typeof x === 'string' ? x.slice(0, n) : ''; }, o = {};
+  if (Array.isArray(v.ask)) o.ask = v.ask.slice(0, 100).map(function (x) { return s(x, 40); }).filter(Boolean);
+  if (Array.isArray(v.give)) o.give = v.give.slice(0, 100).map(function (g) { g = g || {}; return { f: s(g.f, 40), s: g.s === 'declined' ? 'declined' : 'accepted', n: s(g.n, 300), p: s(g.p, 30), e: s(g.e, 120) }; });
+  if (Array.isArray(v.rec)) o.rec = v.rec.slice(0, 100).map(function (g) { g = g || {}; return { f: s(g.f, 40), t: s(g.t, 1500), ts: Number(g.ts) || 0 }; });
+  if (Array.isArray(v.ok)) o.ok = v.ok.slice(0, 100).map(function (x) { return s(x, 60); });
+  return o;
+}
+function cmList() { return (db.cmatch = db.cmatch || []); }
+function cmMine(uid0) { var id = uid0 || (me() && me().id); return cmList().filter(function (m) { return m.by === id; }); }
+profPayload = (function (prev) { return function (u) {
+  var o = prev(u), q = u.cq;
+  if (u.role !== 'admin' && q && q.ts && coffeePlus(u)) { var now = Date.now(); o.cq = cqClean({ h: q.h, v: q.v, r: q.r, s: (q.slots || []).filter(function (x) { return x.t > now; }).map(function (x) { return [x.f, x.t]; }) }); }
+  var ms = cmMine(u.id).filter(function (m) { return m.t > Date.now() - 14 * 86400000; }).map(function (m) { return { i: m.id, o: m.with, t: m.t, e: m.e, f: m.init ? 1 : 0, a: m.mine.a, p: m.mine.p || '' }; });
+  if (ms.length) o.cm = ms;
+  return o;
+}; })(profPayload);
+var CQ_STOP = 'the and for with that this have from you are but not all can your about like love into out get got too very really just more some any new one two our their they them was were has had its what when who how why would could should been being also than then there here'.split(' ');
+function cqWords(t) { var o = {}; String(t || '').toLowerCase().split(/[^a-z0-9+#]+/).forEach(function (w) { if (w.length >= 3 && CQ_STOP.indexOf(w) < 0) o[w] = 1; }); return o; }
+function cqCommon(a, b) { return Object.keys(a).filter(function (w) { return b[w]; }); }
+function cqSlotsOf(x) { var q = x.cq || {}; return (q.s || []).map(function (p) { return { f: p[0], t: p[1] }; }).concat((q.slots || []).map(function (p) { return { f: p.f, t: p.t }; })); }
+function cqOverlap(mine, theirs) {
+  var best = null, now = Date.now() + 3600000;
+  (mine || []).forEach(function (a) { (theirs || []).forEach(function (b) { var s = Math.max(a.f, b.f, now), e = Math.min(a.t, b.t); if (e - s >= 1800000 && (!best || s < best.t)) best = { t: s, e: s + 1800000, len: e - s }; }); });
+  return best;
+}
+function cmWith(uid0, otherId) { return cmMine(uid0).filter(function (m) { return m.with === otherId; }); }
+function cmDone(m) { return m.mine.a === 'n' || m.peer.a === 'n' || m.mine.p === 'm' || m.mine.p === 's' || m.mine.p === 'a'; }
+function cmConfirmed(m) { return m.mine.a === 'y' && m.peer.a === 'y'; }
+function cqMatches(u) {
+  var q = u.cq; if (!q || !q.ts) return [];
+  var mine = (q.slots || []).filter(function (x) { return x.t > Date.now(); }), mw = cqWords((q.h || '') + ' ' + (q.v || '')), mr = cqWords(q.r);
+  return plusMembers(u.id).filter(function (x) { return x.cq && (x.cq.ts || Array.isArray(x.cq.s)) && !cmWith(u.id, x.id).some(function (m) { return !cmDone(m) || m.mine.p === 's' || m.mine.p === 'm'; }) && !cmWith(u.id, x.id).some(function (m) { return m.mine.a === 'n' || m.peer.a === 'n'; }); })
+    .map(function (x) {
+      var o = cqOverlap(mine, cqSlotsOf(x)); if (!o) return null;
+      var hc = cqCommon(mw, cqWords((x.cq.h || '') + ' ' + (x.cq.v || ''))), rc = cqCommon(mr, cqWords(x.cq.r));
+      return { p: x, o: o, hc: hc, rc: rc, score: hc.length * 10 + rc.length * 15 + (o.len >= 3600000 ? 5 : 0) };
+    }).filter(Boolean).sort(function (a, b) { return b.score - a.score || a.o.t - b.o.t; }).slice(0, 12);
+}
+function cqSlotsHtml(q) {
+  var sl = (q && q.slots || []).filter(function (x) { return x.t > Date.now(); });
+  return sl.length ? '<ul class="list">' + sl.map(function (x, i) { return '<li class="row"><div class="grow"><span class="name">' + esc(dt(x.f)) + ' to ' + esc(new Date(x.t).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })) + '</span></div><button class="btn ghost small" type="button" data-act="cq-slot-del" data-i="' + i + '" aria-label="Remove this time">Remove</button></li>'; }).join('') + '</ul>' : '<p class="sub">No times yet. Add at least one time you could meet.</p>';
+}
+function cqFormHtml(u) {
+  var q = u.cq || {}, ch = q.ch || 'email';
+  return '<section class="box strong"><h2>' + (u.cq ? 'Your Coffee Plus questionnaire' : 'Welcome to Coffee Plus ✨ Tell us about you') + '</h2><p class="sub">We use this to match you with the Plus member who fits you best. Your reference contact stays private until you choose to share it with someone you have met.</p>' +
+    '<div class="field"><label for="cq-h">Hobbies and interests</label><input type="text" id="cq-h" maxlength="300" value="' + esc(q.h || '') + '" placeholder="Hiking, baking, chess, K-dramas, running…"></div>' +
+    '<div class="field"><label for="cq-v">What are you like to talk to?</label><input type="text" id="cq-v" maxlength="300" value="' + esc(q.v || '') + '" placeholder="Curious, funny, big on podcasts, perfect Sunday is a long walk…"></div>' +
+    '<div class="field"><label for="cq-r">Your target role</label><input type="text" id="cq-r" maxlength="120" value="' + esc(q.r || '') + '" placeholder="Data analyst, project coordinator…"></div>' +
+    '<div class="field"><label for="cq-ch">Best way for someone to contact you as a reference</label><select id="cq-ch"><option value="email"' + (ch === 'email' ? ' selected' : '') + '>Email</option><option value="phone"' + (ch === 'phone' ? ' selected' : '') + '>Phone</option><option value="other"' + (ch === 'other' ? ' selected' : '') + '>Something else (LinkedIn, text…)</option></select></div>' +
+    '<div class="field"><label for="cq-cv">Your contact details for that</label><input type="text" id="cq-cv" maxlength="120" value="' + esc(q.cv || '') + '" placeholder="you@email.com or +1 555 123 4567"></div>' +
+    '<h3>When are you free to meet?</h3><p class="sub">Add dates and times. We only match you with people who are free at the same time.</p>' + cqSlotsHtml(q) +
+    '<div class="row2" style="margin-top:8px"><input type="date" id="cq-d" aria-label="Date"><input type="time" id="cq-f" aria-label="From"><input type="time" id="cq-t" aria-label="Until"><button class="btn ghost small" type="button" data-act="cq-slot-add">Add this time</button></div>' +
+    '<div class="acts" style="margin-top:12px"><button class="btn" type="button" data-act="cq-save">Save and find my matches</button></div></section>';
+}
+function cqRead(u) {
+  var g = function (id) { var e = $(id); return e ? e.value : null; }; u.cq = u.cq || { slots: [] }; u.cq.slots = u.cq.slots || [];
+  [['h', 'cq-h'], ['v', 'cq-v'], ['r', 'cq-r'], ['ch', 'cq-ch'], ['cv', 'cq-cv']].forEach(function (p) { var x = g(p[1]); if (x !== null) u.cq[p[0]] = x.trim(); });
+}
+acts['cq-slot-add'] = function () {
+  var u = me(); if (!coffeePlus(u)) return; cqRead(u); var d = $('cq-d').value, a = $('cq-f').value, b = $('cq-t').value;
+  if (!d || !a || !b) { toast('Choose a date, a start time and an end time.'); return; }
+  var f = new Date(d + 'T' + a).getTime(), t = new Date(d + 'T' + b).getTime();
+  if (!(t - f >= 1800000)) { toast('Leave at least 30 minutes between start and end.'); return; }
+  if (!(t > Date.now())) { toast('Choose a time in the future.'); return; }
+  if (u.cq.slots.length >= 12) { toast('You can add up to 12 times.'); return; }
+  u.cq.slots.push({ f: f, t: t }); save(); refresh();
+};
+acts['cq-slot-del'] = function (el) { var u = me(); cqRead(u); var sl = u.cq.slots.filter(function (x) { return x.t > Date.now(); }); sl.splice(+el.dataset.i, 1); u.cq.slots = sl; save(); refresh(); };
+acts['cq-save'] = function () {
+  var u = me(); if (!coffeePlus(u)) return; cqRead(u); var q = u.cq;
+  if (!q.h || q.h.length < 3) { toast('Tell us a few hobbies or interests.'); return; }
+  if (!q.r) { toast('Add your target role.'); return; }
+  if (!q.cv || q.cv.length < 5) { toast('Add the contact details you would share as a reference.'); return; }
+  if (!(q.slots || []).some(function (x) { return x.t > Date.now(); })) { toast('Add at least one time you are free.'); return; }
+  q.ts = Date.now(); save(); if (typeof profPublish === 'function') profPublish(true); ui.ct = 'match'; toast('Saved. Here are your best matches.'); refresh();
+};
+acts['cq-edit'] = function () { ui.cqEdit = 1; refresh(); };
+acts['cq-save'] = (function (prev) { return function () { ui.cqEdit = 0; prev(); }; })(acts['cq-save']);
+acts['cm-req'] = function (el) {
+  var u = me(), o = byId(db.users, el.dataset.id); if (!coffeePlus(u) || !o) return; var t = Number(el.dataset.t); if (!(t > Date.now())) { toast('That time has passed.'); return; }
+  if (cmWith(u.id, o.id).some(function (m) { return !cmDone(m); })) { toast('You already have a chat with this person.'); return; }
+  var m = { id: uid(), by: u.id, with: o.id, t: t, e: t + 1800000, init: true, mine: { a: 'y', p: '' }, peer: { a: 'p', p: '' }, ts: Date.now() }; cmList().push(m);
+  notify(u.id, 'You asked ' + o.name + ' to meet on ' + dt(t) + '.', 'coffee'); if (!o.remote) { cmList().push({ id: m.id + 'r', by: o.id, with: u.id, t: t, e: m.e, init: false, mine: { a: 'p', p: '' }, peer: { a: 'y', p: '' }, ts: Date.now(), localOf: o.id }); notify(o.id, u.name + ' wants to meet you for a Coffee Plus chat on ' + dt(t) + '.', 'coffee'); }
+  save(); toast('Request sent. You will get an alert when they answer.'); refresh();
+};
+acts['cm-yes'] = function (el) { var m = byId(cmList(), el.dataset.id); if (!m) return; m.mine.a = 'y'; notify(me().id, 'Confirmed: Coffee Plus chat on ' + dt(m.t) + '.', 'coffee'); save(); toast('Confirmed. See you then.'); refresh(); };
+acts['cm-no'] = function (el) { var m = byId(cmList(), el.dataset.id); if (!m) return; m.mine.a = 'n'; save(); toast('Declined. Your next match is ready below.'); refresh(); };
+acts['cm-again'] = function (el) {
+  var u = me(), m = byId(cmList(), el.dataset.id), o = m && byId(db.users, m.with); if (!m || !o || !cmConfirmed(m) || cmDone(m)) return;
+  if (!u.cq || !u.cq.ts) { ui.cqEdit = 1; toast('Add your free times first.'); refresh(); return; }
+  var ov = cqOverlap(cqSlotsOf(u), cqSlotsOf(o)); if (!ov) { toast('You two have no shared free time yet. Add more times to your questionnaire and try again.'); return; }
+  m.mine.p = 'a'; acts['cm-req']({ dataset: { id: o.id, t: String(ov.t) } });
+};
+acts['cm-pass'] = function (el) { var m = byId(cmList(), el.dataset.id); if (!m) return; m.mine.p = 'm'; save(); toast('Okay. Keep matching and meeting new people.'); refresh(); };
+acts['cm-join'] = function (el) {
+  var m = byId(cmList(), el.dataset.id); if (!m || !cmConfirmed(m)) return; var now = Date.now();
+  if (now < m.t - 900000) { toast('Not yet. The room opens 15 minutes before ' + dt(m.t) + '.'); return; }
+  if (now > m.t + 3 * 3600000) { toast('This meeting time has passed.'); return; }
+  window.open('https://meet.jit.si/Interviewed-plus-' + String(m.id).replace(/r$/, ''), '_blank', 'noopener');
+};
+function cmGive(u, m) {
+  var q = u.cq || {}, other = byId(db.users, m.with); if (!other) return;
+  var card = { name: u.name, ch: q.ch || 'email', cv: String(q.cv || '').slice(0, 120) };
+  var note = 'Shared after a Coffee Plus chat.' + (card.ch === 'other' ? ' Contact: ' + card.cv : '');
+  var put = function (toId) { var r = refBetween(toId, u.id); var rec = { forId: toId, giverId: u.id, status: 'accepted', note: note, phone: card.ch === 'phone' ? card.cv : '', contactEmail: card.ch === 'email' ? card.cv : '', ts: Date.now() }; if (r) Object.assign(r, rec); else { rec.id = uid(); db.references.push(rec); } };
+  if (!other.remote) { put(other.id); notify(other.id, u.name + ' shared their reference details with you.', 'coffee'); }
+  else if (u.sbId && typeof sbAuthed === 'function') sbAuthed('/rest/v1/shares?on_conflict=id', 'POST', { id: String(m.id).replace(/r$/, '') + '_' + u.id, from_id: u.id, to_id: other.id, data: card }, { 'Prefer': 'resolution=merge-duplicates,return=minimal' }).then(function (r) { if (!r.ok) toast('Could not send your details yet. Try again in a minute.'); }, function () { });
+}
+acts['cm-share'] = function (el) {
+  var u = me(), m = byId(cmList(), el.dataset.id); if (!m || !cmConfirmed(m)) return;
+  if (!u.cq || !u.cq.cv) { ui.cqEdit = 1; toast('Add your reference contact details first.'); refresh(); return; }
+  cmGive(u, m); m.mine.p = 's'; save(); toast('Sent. They can now use you as a reference.'); refresh();
+};
+function sharesLoad() {
+  var u = me(); if (!u || !u.sbId || typeof sbAuthed !== 'function') return Promise.resolve();
+  return sbAuthed('/rest/v1/shares?select=id,from_id,to_id,data&to_id=eq.' + encodeURIComponent(u.id), 'GET').then(function (r) {
+    if (!r.ok || !Array.isArray(r.data)) return; var ch = false;
+    r.data.forEach(function (row) {
+      var d = row.data || {}, from = byId(db.users, row.from_id); if (!from || row.to_id !== u.id) return; var cv = String(d.cv || '').slice(0, 120), k = d.ch === 'phone' ? 'phone' : d.ch === 'email' ? 'contactEmail' : '';
+      var ex = refBetween(u.id, from.id), note = 'Shared after a Coffee Plus chat.' + (!k ? ' Contact: ' + cv : '');
+      if (!ex) { var rec = { id: uid(), forId: u.id, giverId: from.id, status: 'accepted', note: note, phone: '', contactEmail: '', ts: Date.now() }; if (k) rec[k] = cv; db.references.push(rec); notify(u.id, from.name + ' shared their reference details with you.', 'coffee'); ch = true; }
+      else if ((k && ex[k] !== cv) || ex.status !== 'accepted') { ex.status = 'accepted'; if (k) ex[k] = cv; ch = true; }
+    });
+    if (ch) { save(); if (R.name === 'coffee') refresh(); }
+  }, function () { });
+}
+function cmMerge() {
+  var u = me(); if (!u) return; var ch = false;
+  db.users.forEach(function (x) {
+    if (x.id === u.id || !Array.isArray(x.cm)) return;
+    x.cm.forEach(function (e) {
+      if (e.o !== u.id) return;
+      var local = cmMine(u.id).filter(function (z) { return String(z.id).replace(/r$/, '') === e.i && z.with === x.id; })[0];
+      if (!local) { if (!e.f) return; cmList().push({ id: e.i, by: u.id, with: x.id, t: e.t, e: e.e, init: false, mine: { a: 'p', p: '' }, peer: { a: e.a, p: e.p }, ts: Date.now() }); notify(u.id, x.name + ' wants to meet you for a Coffee Plus chat on ' + dt(e.t) + '.', 'coffee'); ch = true; if (R.name === 'coffee') ui.ct = 'match'; return; }
+      if (local.peer.a !== e.a || local.peer.p !== e.p) {
+        if (local.peer.a !== e.a && local.init) notify(u.id, x.name + (e.a === 'y' ? ' confirmed your Coffee Plus chat on ' + dt(local.t) + '.' : ' could not meet. Check your next match.'), 'coffee');
+        local.peer = { a: e.a, p: e.p }; ch = true;
+      }
+    });
+  });
+  if (ch) { save(); if (R.name === 'coffee') refresh(); }
+}
+profLoad = (function (prev) { return function () { var p = prev.apply(null, arguments); return Promise.resolve(p).then(function (v) { try { cmMerge(); sharesLoad(); } catch (e) { } return v; }); }; })(profLoad);
+function cqMatchHtml(u) {
+  var h = '', mine = cmMine(u.id).sort(function (a, b) { return a.t - b.t; }), now = Date.now();
+  var incoming = mine.filter(function (m) { return !m.init && m.mine.a === 'p' && m.peer.a !== 'n' && m.t > now; });
+  if (incoming.length) h += '<section class="box strong"><h3>Someone wants to meet you</h3><ul class="list">' + incoming.map(function (m) { var o = byId(db.users, m.with); return '<li class="row">' + (o ? avatar(o) : '') + '<div class="grow"><span class="name">' + esc(o ? o.name : 'A member') + '</span><span class="meta">' + esc(dt(m.t)) + ' · 30 minutes' + (o && o.cq && o.cq.r ? ' · ' + esc(o.cq.r) : '') + '</span></div><div class="acts"><button class="btn small" type="button" data-act="cm-yes" data-id="' + m.id + '">Yes, meet</button><button class="btn ghost small" type="button" data-act="cm-no" data-id="' + m.id + '">No thanks</button></div></li>'; }).join('') + '</ul></section>';
+  var live = mine.filter(function (m) { return !cmDone(m) && m.mine.a === 'y'; });
+  if (live.length) h += '<h3>Your chats</h3><ul class="list">' + live.map(function (m) {
+    var o = byId(db.users, m.with), conf = cmConfirmed(m), after = conf && now > m.t;
+    return '<li class="row">' + (o ? avatar(o) : '') + '<div class="grow"><span class="name">' + esc(o ? o.name : 'A member') + '</span><span class="meta">' + esc(dt(m.t)) + '</span><div class="chips">' + chip(conf ? 'Confirmed' : 'Waiting for their answer', conf ? 'solid' : 'muted') + '</div></div><div class="acts">' +
+      (conf ? '<button class="btn small" type="button" data-act="cm-join" data-id="' + m.id + '">Join video call</button>' : '') +
+      (after ? '<button class="btn small" type="button" data-act="cm-share" data-id="' + m.id + '">We clicked: share my reference details</button><button class="btn ghost small" type="button" data-act="cm-again" data-id="' + m.id + '">Ask for another chat first</button><button class="btn ghost small" type="button" data-act="cm-pass" data-id="' + m.id + '">Not a match, keep matching</button>' : '') + '</div></li>'; }).join('') + '</ul>';
+  var shared = mine.filter(function (m) { return m.mine.p === 's'; });
+  if (shared.length) h += '<p class="sub">Reference details shared with: ' + shared.map(function (m) { var o = byId(db.users, m.with); return esc(o ? o.name : 'a member'); }).join(', ') + '. Details you receive appear in the References tab.</p>';
+  var ms = cqMatches(u), busy = live.length;
+  h += '<h3>Your best matches</h3>' + (ms.length ? '<ul class="list">' + ms.map(function (x, i) {
+    return '<li class="row">' + avatar(x.p) + '<div class="grow"><span class="name">' + esc(x.p.name) + '</span><span class="meta">' + esc(x.p.cq.r || 'Plus member') + '</span><div class="chips">' + chip(i === 0 ? '⭐ Best match' : x.score > 0 ? 'Good match' : 'Free at the same time', i === 0 ? 'solid' : 'muted') + (x.hc.length ? chip('Both like ' + x.hc.slice(0, 3).join(', '), 'muted') : '') + (x.rc.length ? chip('Same field', 'muted') : '') + '</div><span class="meta">Free to meet ' + esc(dt(x.o.t)) + '</span></div>' +
+      '<button class="btn small" type="button" data-act="cm-req" data-id="' + x.p.id + '" data-t="' + x.o.t + '">Ask to meet</button></li>'; }).join('') + '</ul>' :
+    '<div class="empty"><h3>No matches yet</h3><p>We match you with Plus members who have filled in the questionnaire and are free at the same time as you. More times means more matches. We will alert you when someone fits.</p></div>');
+  return h + '<p class="notice">A Coffee Plus chat is one 30-minute video call. If you both like each other, tap the share button after the call and the other person gets your reference details. Not sure yet? Ask for another chat first. If you do not click, nothing is shared and you keep matching. Nobody is ever forced to be a reference.</p>';
+}
+viewCoffee = (function (prev) { return function () {
+  var u = me(); if (!u || !coffeePlus(u)) return prev();
+  if (!ui.ctSet) { ui.ctSet = 1; if (!(u.cq && u.cq.ts) || cmMine(u.id).some(function (m) { return !cmDone(m) && (m.mine.a === 'p' || cmConfirmed(m)); })) ui.ct = 'match'; }
+  if (ui.ct !== 'match') { prev(); var sg = document.querySelector('#app .seg'); if (sg) sg.insertAdjacentHTML('beforeend', '<button type="button" data-act="ct-tab" data-v="match" aria-pressed="false">Plus matches</button>'); return; }
+  var tabs = '<div class="seg" role="group" aria-label="Coffee chat"><button type="button" data-act="ct-tab" data-v="chats" aria-pressed="false">Chats</button><button type="button" data-act="ct-tab" data-v="messages" aria-pressed="false">Messages</button><button type="button" data-act="ct-tab" data-v="match" aria-pressed="true">Plus matches</button></div>';
+  var body = (!(u.cq && u.cq.ts) || ui.cqEdit) ? cqFormHtml(u) : '<div class="acts" style="justify-content:flex-end"><button class="btn ghost small" type="button" data-act="cq-edit">Edit my questionnaire and times</button></div>' + cqMatchHtml(u);
+  show('<div class="page" style="max-width:860px"><div class="page-head"><div><span class="eyebrow">Coffee Plus ✨</span><h1>Plus matches</h1></div></div>' + tabs + body + '</div>');
+}; })(viewCoffee);
+
 /* ---- Video feedback: "Great video" or "Needs improvement" (one choice per person, shared through profiles) ---- */
 function fbTally(vid) {
   var g = 0, n = 0; db.users.forEach(function (x) { var f = x.fb && x.fb[vid]; if (f === 'g') g++; else if (f === 'i') n++; });
@@ -6107,7 +6331,7 @@ function jobStatsHtml(j) {
 /* stats next to "Manage" in the employer's job list */
 viewJobs = (function (prev) { return function () {
   prev(); var u = me(); if (!u || u.role !== 'employer') return;
-  document.querySelectorAll('#app a[href^="#job-"]').forEach(function (a) { if (a.dataset.st || !/manage/i.test(a.textContent)) return; var j = byId(db.jobs, a.getAttribute('href').slice(5)); if (!j || j.employerId !== u.id) return; a.dataset.st = 1; var host = a.closest('li') || a.parentNode; var d = document.createElement('div'); d.innerHTML = jobStatsHtml(j); (host.querySelector('.grow') || host).appendChild(d.firstChild); });
+  document.querySelectorAll('#app [data-mgr]').forEach(function (a) { if (a.dataset.st) return; var j = byId(db.jobs, a.dataset.id); if (!j || j.employerId !== u.id) return; a.dataset.st = 1; var host = a.closest('li') || a.parentNode; var d = document.createElement('div'); d.innerHTML = jobStatsHtml(j); (host.querySelector('.grow') || host).appendChild(d.firstChild); });
 }; })(viewJobs);
 
 acts['mt-tab'] = function (el) { ui.mt = el.dataset.v; ui.pane = ''; refresh(); };
@@ -6143,8 +6367,11 @@ function paneHtml(j, p) {
   return '<aside class="pane" id="pane" tabindex="-1" aria-label="' + esc(p.name) + '"><div class="pane-head">' + avatar(p) + '<div class="grow"><b>' + esc(p.name) + '</b><span class="meta">' + (pctOk() ? c.total + '% overall match' + (c.s !== null && c.s !== undefined ? ' · screening ' + c.s + '%' : '') : 'Match percentages come with Network Control') + '</span></div><button class="btn ghost small ibtn" type="button" data-act="pane-close" aria-label="Close panel">✕</button></div><div class="seg" role="group" aria-label="Candidate details">' + tabs + '</div><div class="pane-body">' + body + '</div></aside>';
 }
 
+var nextMt = '';
+acts['job-go'] = function (el) { nextMt = el.dataset.v || 'people'; location.hash = '#job-' + el.dataset.id; };
 function manageJob(j, u) {
-  var tab = ui.mt === 'edit' ? 'edit' : 'people', ppl = jobPeople(j).map(function (p) { return { p: p, c: candScore(p, j) }; });
+  if (nextMt) { ui.mt = nextMt; nextMt = ''; }
+  var tab = ui.mt === 'edit' ? 'edit' : ui.mt === 'sponsor' ? 'sponsor' : 'people', ppl = jobPeople(j).map(function (p) { return { p: p, c: candScore(p, j) }; });
   var shown = ppl.filter(function (x) { return (j.crossed || []).indexOf(x.p.id) < 0; }).sort(function (a, b) { return b.c.total - a.c.total || a.p.name.localeCompare(b.p.name); }), crossed = ppl.filter(function (x) { return (j.crossed || []).indexOf(x.p.id) >= 0; });
   var d = (typeof empDebts === 'function') ? empDebts(u).filter(function (x) { return x.j.id === j.id; })[0] : null, c = interviewedIds(j);
   var all = db.users.filter(function (x) { return x.role === 'interviewer' && !x.suspended && !ppl.some(function (y) { return y.p.id === x.id; }); });
@@ -6161,9 +6388,10 @@ function manageJob(j, u) {
     '<div class="page-head"><div><span class="eyebrow">' + esc(jobMeta(j)) + '</span><h1>' + esc(j.title) + '</h1></div><div class="acts">' + chip(j.status === 'open' ? 'Open' : 'Closed', j.status === 'open' ? 'solid' : 'muted') +
     '<button class="btn ghost small" type="button" data-act="job-toggle" data-id="' + j.id + '">' + (j.status === 'open' ? 'Close job' : 'Reopen job') + '</button><button class="btn danger small" type="button" data-act="job-delete" data-id="' + j.id + '">Delete job</button></div></div>' + closing +
     (d ? '<div class="notice">You still need to refer ' + d.left + ' of the people you interviewed to another job before you can post a new one. <a href="#job-new">Do it now</a></div>' : '') + jobStatsHtml(j) +
-    '<div class="seg" role="group" aria-label="Job sections"><button type="button" data-act="mt-tab" data-v="people" aria-pressed="' + (tab === 'people') + '">Interviewees</button><button type="button" data-act="mt-tab" data-v="edit" aria-pressed="' + (tab === 'edit') + '">Edit job post</button></div>' +
-    (tab === 'people' ? people : sponsorPanel(j, u) + '<section class="box"><h3>Job details, questions and screening</h3>' + jobForm(j) + '</section>') + pane + '</div>', function () {
+    '<div class="seg" role="group" aria-label="Job sections"><button type="button" data-act="mt-tab" data-v="people" aria-pressed="' + (tab === 'people') + '">Interviewees</button><button type="button" data-act="mt-tab" data-v="sponsor" aria-pressed="' + (tab === 'sponsor') + '">Sponsor</button><button type="button" data-act="mt-tab" data-v="edit" aria-pressed="' + (tab === 'edit') + '">Edit job</button></div>' +
+    (tab === 'people' ? people : tab === 'sponsor' ? sponsorPanel(j, u) : '<section class="box"><h3>Job details, questions and screening</h3>' + jobForm(j) + '</section>') + pane + '</div>', function () {
       if (typeof tidyJobForm === 'function') tidyJobForm();
+      var spb = document.getElementById('sponsor-box'); if (spb && ui.mt === 'sponsor') spb.open = true;
       document.querySelectorAll('video.pane-video').forEach(function (v) { try { attachVideo(v, v.dataset.vid); } catch (e) { } });
     });
 }
@@ -6296,6 +6524,8 @@ payGate('boost-buy', function (el) { return 'boost:' + el.dataset.plan; });
 payGate('sponsor', function (el) { return 'sponsor:' + el.dataset.plan; });
 payGate('coffee-sub', function () { return 'coffee'; });
 payGate('coffee-plus', function () { return 'coffee-plus'; });
+var PORTAL_URL = 'https://billing.stripe.com/p/login/14AcN51mfgj9cbicld0sU00';
+acts['manage-sub'] = function () { window.open(PORTAL_URL, '_blank', 'noopener'); toast('Opening your billing page. Use the same email you paid with.'); };
 /* ---- Network Control pop-ups for the give-back rules, and rejected interviewees must refer before posting videos ---- */
 function netPop(who) {
   if (document.getElementById('netpop') || netPaid(me())) return;
